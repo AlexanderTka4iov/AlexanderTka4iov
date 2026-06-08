@@ -4,8 +4,8 @@ Middle Software Developer
 
 ## About Me
 
-- Building web applications and business systems
-- Experience as Tech Lead
+- Developing web applications with modern technologies
+- Exploring software architecture and best practices
 - Interested in AI, analytics, and automation
 
 ## Contacts
